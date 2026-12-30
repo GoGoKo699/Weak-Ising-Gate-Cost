@@ -78,4 +78,10 @@ Follow the [construction and proof](../science/result.md), then compare the [fin
 
 **M30** · Reproduce the finite index evolution and contrast stock with expected consumption.
 
+**Application.** Track the two signs of a remote rotation. Bound the number of likely stock words after a random sequence of corrections. [Check the argument](../science/mixed-catalyst.md).
+
 [Return to the result](../README.md)
+
+## Returning a mixed catalyst after weak gates
+
+Read John Watrous, [*The Theory of Quantum Information*](https://cs.uwaterloo.ca/~watrous/TQI/), Cambridge, 2018, Chapters 3 and 6. Track the two signs of a remote rotation. Bound the number of likely stock words after a random sequence of corrections. Then follow the [joint argument](../science/mixed-catalyst.md).
