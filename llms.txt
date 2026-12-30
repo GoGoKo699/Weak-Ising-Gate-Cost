@@ -1,0 +1,10 @@
+# How many Bell pairs buy a layer of weak gates?
+
+> For n disjoint remote ZZ rotations of strength 1/n, a hard Bell stock costs n exactly and Θ(log(1/ε)) for n≥1/ε, with a matching order estimate for the full small-error crossover.
+
+- [Question and assumptions](README.md)
+- [Scientific argument](science/result.md) — How much can approximation reduce the rank cost?
+- [Learning route](learning/README.md) — What is paid on the most expensive branch?
+- [Related work](references/README.md)
+- [Reproduction](verification/README.md)
+- [Code](verification/check.py)
