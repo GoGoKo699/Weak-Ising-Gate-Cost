@@ -14,7 +14,7 @@ Read the [proof and references](science/result.md) or follow the [30 learning mi
 
 ## Returning a mixed catalyst after weak gates
 
-A layer of n remote ZZ rotations of angle 1/n needs and suffices with a mixed catalyst whose log dimension is of order 1/ε. The bound charges the joint return with the output and its reference.
+A layer of n remote ZZ rotations of angle 1/n has optimal mixed catalyst log dimension of order 1/ε. The bound charges the joint return with the output and its reference.
 
 [Derivation](science/mixed-catalyst.md) · [Catalytic-Dense-Coding](https://github.com/GoGoKo699/Catalytic-Dense-Coding)
 
